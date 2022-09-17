@@ -3,6 +3,14 @@
 
 Stock Analyst le permitirá gestionar los datos de valoración de las acciones que usted elija y ordenar dichas acciones en función de su CAGR a 3 años
 
+## Requisitos del Sistema
+
+El sistema debe tener instalado **.Net 6.0** para **aplicaciones de escritorio windows x64** (.NET Desktop Runtime).
+
+Puedes descargarlo aquí: https://dotnet.microsoft.com/en-us/download/dotnet/6.0
+
+Asegúrate de seleccionar el enlace correspondiente a **.NET Desktop Runtime - x64**
+
 ## Cómo Añadir una Nueva Acción
 
 Los pasos para añadir una acción nueva al sistema son los siguientes:
