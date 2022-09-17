@@ -6,7 +6,7 @@ Stock Analyst le permitirá gestionar los datos de valoración de las acciones q
 ## Cómo Añadir una Nueva Acción
 
 Los pasos para añadir una acción nueva al sistema son los siguientes:
-* Buscar el ticker
+* [Buscar el ticker](https://github.com/PedroPareja/stock-analyst-docs/wiki/Manual#buscar-el-ticker-de-una-acci%C3%B3n)
 * Obtener los datos históricos fundamentales de la compañía:
   * Income Statement
   * Balance Sheet
