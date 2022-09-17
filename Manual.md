@@ -14,7 +14,7 @@ Asegúrate de seleccionar el enlace correspondiente a **.NET Desktop Runtime - x
 ## Cómo Añadir una Nueva Acción
 
 Los pasos para añadir una acción nueva al sistema son los siguientes:
-* [Buscar el ticker](https://github.com/PedroPareja/stock-analyst-docs/wiki/Manual#busqueda-del-ticker-de-una-acci%C3%B3n)
+* [Buscar el ticker](https://github.com/PedroPareja/stock-analyst-docs/wiki/Manual#b%C3%BAsqueda-del-ticker-de-una-acci%C3%B3n)
 * Obtener los datos históricos fundamentales de la compañía:
   * Income Statement
   * Balance Sheet
