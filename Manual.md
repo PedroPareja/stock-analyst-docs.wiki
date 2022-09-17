@@ -43,9 +43,9 @@ analyst search "Storskogen Group"
 ```
 ![](https://github.com/PedroPareja/stock-analyst-docs/raw/main/Media/Images/Screens/search-example.png)
 
-## Actualización de los Precios de las Acciones
+## Actualización del Precio de las Acciones
 
-Para actualizar los precios de las acciones utilizaremos el comando `update`:
+Para actualizar el precio de las acciones utilizaremos el comando `update`:
 ```
 analyst update
 ```
