@@ -43,6 +43,22 @@ analyst search "Storskogen Group"
 ```
 ![](https://github.com/PedroPareja/stock-analyst-docs/raw/main/Media/Images/Screens/search-example.png)
 
+## Datos Fundamentales - Importación desde TIKR
+
+Obtendremos los datos fundamentales de las distintas compañías a través de TIKR. 
+
+**TIKR debe de estar en inglés** o la importación no funcionará.
+
+Para las tablas de **INCOME STATEMENT, BALANCE SHEET y CASH FLOW STATEMENT** (en el apartado de FINANCIALS) haremos lo siguiente:
+* Nos aseguramos de que muestra los informes anuales (**ANNUAL**) 
+* Nos aseguramos de que **DISPLAY UNITS = MM**
+* Nos aseguramos de que la divisa de los datos financieros y del precio en el que cotiza es la misma
+* Nos aseguramos de que el periodo de tiempo seleccionado comprende **al menos los 5 últimos años**
+* Copiamos la tabla haciendo clic en **"COPY TABLE"** o en el símbolo del portapapeles
+* Ejecutamos el comando para importar dicha tabla en stock analyst: `analyst tikr <ticker>`
+
+El copiar la tabla y ejecutar el comando para importarla en el programa **lo tenemos que repetir para cada una de las 3 tablas**
+
 ## Actualización del Precio de las Acciones
 
 Para actualizar el precio de las acciones utilizaremos el comando `update`:
