@@ -53,3 +53,16 @@ analyst update
 analyst update
 ```
 ![](https://github.com/PedroPareja/stock-analyst-docs/raw/main/Media/Images/Screens/update-example.png)
+
+## Listado de Acciones en Función del Rendimiento Esperado
+
+Podemos obtener un listado de las acciones ordenado por el **CAGR esperado a 3 años** con el comando `list`:
+```
+analyst list
+```
+
+### Ejemplo
+```
+analyst list
+```
+![](https://github.com/PedroPareja/stock-analyst-docs/raw/main/Media/Images/Screens/list-example.png)
