@@ -1,4 +1,4 @@
-## Requisitos del Sistema
+## Requisitos del Sistema - ¡¡IMPORTANTE!!
 
 El sistema debe tener instalado **.Net 6.0** para **aplicaciones de escritorio windows x64** (.NET Desktop Runtime).
 
