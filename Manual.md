@@ -66,3 +66,17 @@ analyst list
 analyst list
 ```
 ![](https://github.com/PedroPareja/stock-analyst-docs/raw/main/Media/Images/Screens/list-example.png)
+
+## Borrado de una Acción
+
+Para borrar todos los datos relacionados con una acción específica disponemos del comando `clean`:
+```
+analyst clean <ticker>
+```
+
+### Ejemplo
+```
+analyst clear SAN.MC
+```
+
+![](https://github.com/PedroPareja/stock-analyst-docs/raw/main/Media/Images/Screens/clean-example.png)
