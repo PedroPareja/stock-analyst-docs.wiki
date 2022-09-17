@@ -37,7 +37,7 @@ La aplicación contiene en comando `search` para ayudarnos a seleccionar el tick
 analyst search <término-a-buscar>
 ```
 
-### Ejemplo
+#### Ejemplo
 ```
 analyst search "Storskogen Group"
 ```
@@ -66,7 +66,7 @@ Para actualizar el precio de las acciones utilizaremos el comando `update`:
 analyst update
 ```
 
-### Ejemplo
+#### Ejemplo
 ```
 analyst update
 ```
@@ -79,7 +79,7 @@ Podemos obtener un listado de las acciones ordenado por el **CAGR esperado a 3 a
 analyst list
 ```
 
-### Ejemplo
+#### Ejemplo
 ```
 analyst list
 ```
@@ -92,7 +92,7 @@ Para borrar todos los datos relacionados con una acción específica disponemos 
 analyst clean <ticker>
 ```
 
-### Ejemplo
+#### Ejemplo
 ```
 analyst clear SAN.MC
 ```
