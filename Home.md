@@ -1,3 +1,5 @@
+![](https://github.com/PedroPareja/stock-analyst-docs/raw/main/Media/Images/Stock%20Analyst%20-%20Banner%20-%20Small.jpg)
+
 ## Requisitos del Sistema
 
 El sistema debe tener instalado **.Net 6.0** para **aplicaciones de escritorio windows x64** (.NET Desktop Runtime).
