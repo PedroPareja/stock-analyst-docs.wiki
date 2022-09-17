@@ -3,9 +3,7 @@
 
 Stock Analyst le permitirá gestionar los datos de valoración de las acciones que usted elija y ordenar dichas acciones en función de su CAGR a 3 años (entre otras cosas).
 
-Al ser una aplicación de línea de comando requiere de ciertos conocimientos acerca del uso de la consola/terminal del sistema. Si no es un campo que domine quizás estos artículos puedan ayudarle:
- * https://www.xatakawindows.com/windows/quieres-aprender-a-usar-consola-sistema-estos-comandos-pueden-ayudarte-tus-primeros-pasos
- * https://www.adslzone.net/esenciales/windows/guia-comandos-cmd-windows/
+Al ser una **aplicación de línea de comando** requiere de ciertos conocimientos avanzados de informática. Puede consultar la [**Guía para Novatos**](https://github.com/PedroPareja/stock-analyst-docs/wiki/Gu%C3%ADa-para-Novatos)
 
 ## Requisitos del Sistema
 
