@@ -7,7 +7,7 @@ Stock Analyst le permitirá gestionar los datos de valoración de las acciones q
 
 El sistema debe tener instalado **.Net 6.0** para **aplicaciones de escritorio windows x64** (.NET Desktop Runtime).
 
-Mas información aquí.
+Mas información [aquí](https://github.com/PedroPareja/stock-analyst-docs/wiki#requisitos-del-sistema).
 
 ## Cómo Añadir una Nueva Acción
 
