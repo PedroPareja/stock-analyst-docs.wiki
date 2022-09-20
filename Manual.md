@@ -59,6 +59,24 @@ Para las tablas de **INCOME STATEMENT, BALANCE SHEET y CASH FLOW STATEMENT** (en
 
 El copiar la tabla y ejecutar el comando para importarla en el programa **lo tenemos que repetir para cada una de las 3 tablas**
 
+## Parámetros de Valoración
+
+Para consultar y manipular los parámetros de valoración de una acción/compañía utilizaremos el parámetro `valuation` (o en su forma corta `val`):
+```
+analyst val <ticker> <opción>
+```
+
+### Visualización de los Parámetros Actuales
+
+Para visualizar los parámetros, además de información adicional sobre la acción utilizaremos la opción `info`:
+```
+analyst val <ticker> info
+```
+#### Ejemplo
+```
+analyst val GOOGL info
+```
+
 ## Actualización del Precio de las Acciones
 
 Para actualizar el precio de las acciones utilizaremos el comando `update`:
