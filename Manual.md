@@ -19,7 +19,7 @@ Los pasos para añadir una acción nueva al sistema son los siguientes:
   * Income Statement
   * Balance Sheet
   * Cash Flow Statement
-* Establecer los parámetros de valoración:
+* Establecer los [parámetros de valoración](https://github.com/PedroPareja/stock-analyst-docs/wiki/Manual#par%C3%A1metros-de-valoraci%C3%B3n):
   * Establecer los beneficios estimados para el primer año (Opcional)
   * Revisar la tasa de crecimiento generada automáticamente
   * Múltiplo PER
@@ -67,6 +67,8 @@ analyst val <ticker> <opción>
 ```
 
 La mayoría de los parámetros de valoración se establecerán de forma automática una vez que importe los datos fundamentales: **no olvide revisarlos** y corregirlos en caso de que sea necesario. Los múltiplos de valoración siempre será necesario introducirlos a mano: puede usar como referencia la media histórica de los últimos 5 años que encontrará en la pantalla de visualización de parámetros.
+
+Recuerde que para que una acción aparezca en el [listado de retorno CAGR](https://github.com/PedroPareja/stock-analyst-docs/wiki/Manual#listado-de-acciones-en-funci%C3%B3n-del-rendimiento-esperado) ésta debe de tener asignada al menos un parámetro de valoración (y preferiblemente querrá asignar más de uno, por ejemplo 3: PER, P/FCF y EV/EBITDA)
 
 ### Visualización de los Parámetros Actuales
 
