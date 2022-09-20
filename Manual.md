@@ -146,3 +146,23 @@ analyst clear SAN.MC
 ```
 
 ![](https://github.com/PedroPareja/stock-analyst-docs/raw/main/Media/Images/Screens/clean-example.png)
+
+## Exportar los Datos y Proyecciones de una Acción
+
+Podemos exportar los datos y las proyecciones futuras de una acción/compañía en formato CSV:
+```
+analyst export <ticker> <nombre-fichero>
+```
+
+Cuando abramos el fichero resultante es importante indicarle al software que para la separación decimal se utiliza el punto, en el caso de LibreOffice esto se haría indicando que el idioma del CVS es inglés de EEUU:
+
+![](https://github.com/PedroPareja/stock-analyst-docs/raw/main/Media/Images/Screens/SpreadSheet/csv-options.png)
+
+#### Ejemplo
+```
+analyst export GOOGL GOOGL.csv
+```
+![](https://github.com/PedroPareja/stock-analyst-docs/raw/main/Media/Images/Screens/export-example.png)
+
+#### Ejemplo de Resultado
+![](https://github.com/PedroPareja/stock-analyst-docs/raw/main/Media/Images/Screens/SpreadSheet/csv-export.png)
