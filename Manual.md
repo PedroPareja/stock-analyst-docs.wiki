@@ -66,6 +66,8 @@ Para consultar y manipular los parámetros de valoración de una acción/compañ
 analyst val <ticker> <opción>
 ```
 
+La mayoría de los parámetros de valoración se establecerán de forma automática una vez que importe los datos fundamentales: **no olvide revisarlos** y corregirlos en caso de que sea necesario. Los múltiplos de valoración siempre será necesario introducirlos a mano: puede usar como referencia la media histórica de los últimos 5 años que encontrará en la pantalla de visualización de parámetros.
+
 ### Visualización de los Parámetros Actuales
 
 Para visualizar los parámetros, además de información adicional sobre la acción utilizaremos la opción `info`:
@@ -76,6 +78,32 @@ analyst val <ticker> info
 ```
 analyst val GOOGL info
 ```
+![](https://github.com/PedroPareja/stock-analyst-docs/raw/main/Media/Images/Screens/val-info-example.png)
+
+### Establecer los Parámetros de Valoración
+
+Para establecer los parámetros de valoración utilizaremos la opción `set`:
+```
+analyst val <ticker> set <val-param> <valor>
+```
+
+Los valores posibles para `val-param` son:
+* `REV`: ventas estimadas para el siguiente año (en millones)
+* `PER`: Múltiplo PER
+* `FCF`: Múltiplo P/FCF
+* `EBITDA`: Múltiplo EV/EBITDA
+* `EBIT`: Mñultiplo EV/EBIT
+* `GROWTH`: crecimiento estimado de ventas (tanto por 1)
+* `EBITMARGIN`: margen EBIT (tanto por 1)
+* `TAXRATE`: ratio de impuestos (tanto por 1)
+* `SHARESINCREASE`: aumento (o disminución si es negativo) de las acciones por año (en millones)
+* `NETDEBTINCREASE`: aumento (o disminución si es negativo) de la deuda neta por año (en millones)
+
+#### Ejemplo
+```
+analyst val GOOGL set PER 21
+```
+![](https://github.com/PedroPareja/stock-analyst-docs/raw/main/Media/Images/Screens/val-set-example.png)
 
 ## Actualización del Precio de las Acciones
 
