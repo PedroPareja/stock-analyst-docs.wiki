@@ -166,3 +166,27 @@ analyst export GOOGL GOOGL.csv
 
 #### Ejemplo de Resultado
 ![](https://github.com/PedroPareja/stock-analyst-docs/raw/main/Media/Images/Screens/SpreadSheet/csv-export.png)
+
+## Comprobación de la Vigencia de los Datos Fundamentales
+
+Podemos comprobar la vigencia de los datos fundamentales con la opción `check`:
+
+```
+analyst check
+```
+
+Ésto nos mostrará aquellas acciones cuya **fecha fiscal del último informe anual** excede el año de antigüedad. 
+
+#### Ejemplo
+```
+analyst check
+```
+
+![](https://github.com/PedroPareja/stock-analyst-docs/raw/main/Media/Images/Screens/check-example.png)
+
+### Actualización de los Datos Fundamentales
+
+Con `check` podremos comprobar si el siguiente informe anual está ya disponible y si es así [importar dichos datos](https://github.com/PedroPareja/stock-analyst-docs/wiki/Manual#datos-fundamentales---importaci%C3%B3n-desde-tikr).
+
+Es importante destacar que una vez actualicemos los datos fundamentales añadiendo el año siguiente se creará una nueva entidad de valoración que habrá que [configurar de nuevo](https://github.com/PedroPareja/stock-analyst-docs/wiki/Manual#par%C3%A1metros-de-valoraci%C3%B3n): es decir, tendremos que establecer de nuevo los múltiplos y comprobar cada uno de los parámetros.
+
