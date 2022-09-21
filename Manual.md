@@ -186,7 +186,7 @@ analyst check
 
 ### Actualización de los Datos Fundamentales
 
-Con `check` podremos comprobar si el siguiente informe anual está ya disponible y si es así [importar dichos datos](https://github.com/PedroPareja/stock-analyst-docs/wiki/Manual#datos-fundamentales---importaci%C3%B3n-desde-tikr).
+Con `check` podremos comprobar si el siguiente informe anual pudiera estar ya disponible y si es así tendremos que [**importar dichos datos**](https://github.com/PedroPareja/stock-analyst-docs/wiki/Manual#datos-fundamentales---importaci%C3%B3n-desde-tikr).
 
-Es importante destacar que una vez que actualicemos los datos fundamentales, añadiendo el año siguiente, se creará una nueva entidad de valoración que habrá que [configurar de nuevo](https://github.com/PedroPareja/stock-analyst-docs/wiki/Manual#par%C3%A1metros-de-valoraci%C3%B3n): es decir, tendremos que establecer de nuevo los múltiplos y comprobar cada uno de los parámetros.
+Es importante destacar que una vez que actualicemos los datos fundamentales, añadiendo el año siguiente, se creará una nueva entidad de valoración que habrá que [**configurar de nuevo**](https://github.com/PedroPareja/stock-analyst-docs/wiki/Manual#par%C3%A1metros-de-valoraci%C3%B3n): es decir, tendremos que establecer de nuevo los múltiplos y comprobar cada uno de los parámetros.
 
