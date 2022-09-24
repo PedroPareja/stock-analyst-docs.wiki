@@ -26,7 +26,7 @@ Los pasos para añadir una acción nueva al sistema son los siguientes:
   * Múltiplo P / FCF
   * Múltiplo EV / EBITDA
   * Múltiplo EV / EBIT
-* Repasar los demás parámetros de valoración generados automáticamente
+* Repasar los demás parámetros de valoración generados automáticamente y corregirlos en caso de que sea necesario
 
 ## Operativa Diaria
 
