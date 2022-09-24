@@ -111,6 +111,8 @@ Los valores posibles para `val-param` son:
 * `SHARESINCREASE`: aumento (o disminución si es negativo) de las acciones por año (en millones)
 * `NETDEBTINCREASE`: aumento (o disminución si es negativo) de la deuda neta por año (en millones)
 
+Tras realizar modificaciones en los parámetros de valoración es conveniente comprobar que todo ha quedado como deseábamos utilizando el comando `info` de nuevo.
+
 #### Ejemplo
 ```
 analyst val GOOGL set PER 21
