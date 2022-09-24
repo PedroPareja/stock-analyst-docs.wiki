@@ -207,6 +207,8 @@ Para exportar, en formato CSV, el historial de los precios y múltiplos de una a
 analyst history <ticker> export <nombre-fichero>
 ```
 
+Para la **apertura del fichero** en una hoja de cálculo compruebe las [indicaciones anteriormente mencionadas](https://github.com/PedroPareja/stock-analyst-docs/wiki/Manual#apertura-de-fichero-csv)
+
 #### Ejemplo
 ```
 analyst history GOOGL export GOOGL-history.csv
