@@ -198,3 +198,16 @@ Con `check` podremos comprobar si el siguiente informe anual pudiera estar ya di
 
 Es importante destacar que una vez que actualicemos los datos fundamentales, añadiendo el año siguiente, se creará una nueva entidad de valoración que habrá que [**configurar de nuevo**](https://github.com/PedroPareja/stock-analyst-docs/wiki/Manual#par%C3%A1metros-de-valoraci%C3%B3n): es decir, tendremos que establecer de nuevo los múltiplos y comprobar cada uno de los parámetros.
 
+## Exportación de los Datos Históricos de una Acción
+
+Para exportar, en formato CSV, el historial de los precios y múltiplos de una acción utilizaremos el comando `history`:
+```
+analyst history <ticker> export <nombre-fichero>
+```
+
+#### Ejemplo
+```
+analyst history GOOGL export GOOGL-history.csv
+```
+
+![](https://github.com/PedroPareja/stock-analyst-docs/raw/main/Media/Images/Screens/history-export-example.png)
