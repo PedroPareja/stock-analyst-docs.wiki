@@ -122,6 +122,12 @@ Para actualizar el precio de las acciones utilizaremos el comando `update`:
 analyst update
 ```
 
+Este comando **no actualizará los precios de las acciones que ya fueron actualizadas en ese mismo día**. Para forzar
+la actualización de todas las acciones puede utilizar la opción `force`:
+```
+analyst update force
+```
+
 #### Ejemplo
 ```
 analyst update
