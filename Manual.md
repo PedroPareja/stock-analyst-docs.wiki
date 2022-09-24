@@ -213,5 +213,7 @@ Para la **apertura del fichero** en una hoja de cálculo compruebe las [indicaci
 ```
 analyst history GOOGL export GOOGL-history.csv
 ```
-
 ![](https://github.com/PedroPareja/stock-analyst-docs/raw/main/Media/Images/Screens/history-export-example.png)
+
+#### Ejemplo de Resultado
+![](https://github.com/PedroPareja/stock-analyst-docs/raw/main/Media/Images/Screens/SpreadSheet/csv-history-export.png)
