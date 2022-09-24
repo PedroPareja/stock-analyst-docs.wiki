@@ -226,3 +226,21 @@ analyst history GOOGL export GOOGL-history.csv
 
 #### Ejemplo de Resultado
 ![](https://github.com/PedroPareja/stock-analyst-docs/raw/main/Media/Images/Screens/SpreadSheet/csv-history-export.png)
+
+### Generación de Gráfica de Múltiplos Históricos
+
+Podemos utilizar los datos históricos exportados para generar una gráfica de los múltiplos históricos en la hoja de cálculo.
+Los pantallazos de ejemplo son de **LibreOffice** pero la operación se puede realizar de forma similar en **MS Excel**.
+
+- Seleccionamos las columnas de las fechas y las de los múltiplos que nos interesan y pulsamos el botón de generar gráfico:
+
+![](https://github.com/PedroPareja/stock-analyst-docs/raw/main/Media/Images/Screens/SpreadSheet/csv-history-graphics-1.png)
+
+- Seleccionamos el tipo de gráfico que nos interesa y confirmamos:
+
+![](https://github.com/PedroPareja/stock-analyst-docs/raw/main/Media/Images/Screens/SpreadSheet/csv-history-graphics-2.png)
+
+- Ajustamos el tamaño del gráfico a nuestro gusto:
+
+![](https://github.com/PedroPareja/stock-analyst-docs/raw/main/Media/Images/Screens/SpreadSheet/csv-history-graphics-3.png)
+
