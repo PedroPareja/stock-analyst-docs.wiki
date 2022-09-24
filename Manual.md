@@ -67,6 +67,8 @@ Para las tablas de **INCOME STATEMENT, BALANCE SHEET y CASH FLOW STATEMENT** (en
 
 El copiar la tabla y ejecutar el comando para importarla en el programa **lo tenemos que repetir para cada una de las 3 tablas**
 
+La primera vez que importemos datos para una nueva compañía el sistema obtendrá en linea otros datos como el nombre de la compañía, el precio actual y los datos de precios históricos.
+
 ## Parámetros de Valoración
 
 Para consultar y manipular los parámetros de valoración de una acción/compañía utilizaremos el parámetro `valuation` (o en su forma corta `val`):
