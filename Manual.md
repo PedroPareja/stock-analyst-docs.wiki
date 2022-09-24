@@ -99,10 +99,10 @@ analyst val <ticker> set <val-param> <valor>
 
 Los valores posibles para `val-param` son:
 * `REV`: ventas estimadas para el siguiente año (en millones)
-* `PER`: Múltiplo PER
-* `FCF`: Múltiplo P/FCF
-* `EBITDA`: Múltiplo EV/EBITDA
-* `EBIT`: Mñultiplo EV/EBIT
+* `PER`: múltiplo PER
+* `FCF`: múltiplo P/FCF
+* `EBITDA`: múltiplo EV/EBITDA
+* `EBIT`: múltiplo EV/EBIT
 * `GROWTH`: crecimiento estimado de ventas (tanto por 1)
 * `EBITMARGIN`: margen EBIT (tanto por 1)
 * `TAXRATE`: ratio de impuestos (tanto por 1)
