@@ -28,6 +28,14 @@ Los pasos para añadir una acción nueva al sistema son los siguientes:
   * Múltiplo EV / EBIT
 * Repasar los demás parámetros de valoración generados automáticamente
 
+## Operativa Diaria
+
+Éste es el procedimiento que recomiendo para el día a día:
+
+* [Actualizar los precios](https://github.com/PedroPareja/stock-analyst-docs/wiki/Manual#actualizaci%C3%B3n-del-precio-de-las-acciones) de las acciones
+* Comprobar si hay acciones/compañías con [actualizaciones pendientes de los datos financieros](https://github.com/PedroPareja/stock-analyst-docs/wiki/Manual#comprobaci%C3%B3n-de-la-vigencia-de-los-datos-fundamentales)
+* Visualizar el [listado de los CAGR actuales](https://github.com/PedroPareja/stock-analyst-docs/wiki/Manual#listado-de-acciones-en-funci%C3%B3n-del-rendimiento-esperado) resultantes
+
 ## Búsqueda del Ticker de una Acción
 
 Es importante que el ticker de las acciones que queremos procesar sea el correcto y coincida con el adoptado por Yahoo Finance, ya que la aplicación se conectará a este sistema para recoger el precio actual y los precios históricos de la acción. Esto es especialmente relevante para las acciones de fuera de EEUU, ya que distintos proveedores de datos asignan distintos sufijos en función del mercado a estos tickers; es decir, para el caso de las acciones que no son de EEUU el ticker que encontraremos en TIKR y en Yahoo Finance será distinto.
