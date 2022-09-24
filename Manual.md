@@ -155,7 +155,7 @@ analyst clear SAN.MC
 
 ![](https://github.com/PedroPareja/stock-analyst-docs/raw/main/Media/Images/Screens/clean-example.png)
 
-## Exportar los Datos y Proyecciones de una Acción
+## Exportación de los Datos y Proyecciones de una Acción
 
 Podemos exportar los datos y las proyecciones futuras de una acción/compañía en formato CSV:
 ```
