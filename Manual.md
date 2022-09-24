@@ -15,7 +15,7 @@ El sistema debe tener instalado **.Net 6.0** para **aplicaciones de escritorio w
 
 Los pasos para añadir una acción nueva al sistema son los siguientes:
 * [Buscar el ticker](https://github.com/PedroPareja/stock-analyst-docs/wiki/Manual#b%C3%BAsqueda-del-ticker-de-una-acci%C3%B3n)
-* [Obtener los datos históricos fundamentales](https://github.com/PedroPareja/stock-analyst-docs/wiki/Manual#datos-fundamentales---importaci%C3%B3n-desde-tikr) de la compañía:
+* [Incorporar los datos históricos fundamentales](https://github.com/PedroPareja/stock-analyst-docs/wiki/Manual#datos-fundamentales---importaci%C3%B3n-desde-tikr) de la compañía:
   * Income Statement
   * Balance Sheet
   * Cash Flow Statement
