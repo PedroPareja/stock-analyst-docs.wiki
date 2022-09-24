@@ -36,7 +36,7 @@ Los pasos para añadir una acción nueva al sistema son los siguientes:
 * Comprobar si hay acciones/compañías con [actualizaciones pendientes de los datos financieros](https://github.com/PedroPareja/stock-analyst-docs/wiki/Manual#comprobaci%C3%B3n-de-la-vigencia-de-los-datos-fundamentales)
 * Visualizar el [listado de los CAGR actuales](https://github.com/PedroPareja/stock-analyst-docs/wiki/Manual#listado-de-acciones-en-funci%C3%B3n-del-rendimiento-esperado) resultantes
 
-De esta forma tendremos de una forma muy rápida una visual de las opciones con rendimientos más atractivos (y las que menos) de entre las empresas que hayamos estudiado y modelado.
+De esta forma tendremos de una forma muy rápida una visual de las opciones con rendimientos futuros esperados más atractivos (y las que menos) de entre las empresas que hayamos estudiado y modelado.
 
 ## Búsqueda del Ticker de una Acción
 
