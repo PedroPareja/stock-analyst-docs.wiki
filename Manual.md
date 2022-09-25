@@ -5,6 +5,8 @@ Stock Analyst le permitirá gestionar los datos de valoración de las acciones q
 
 Al ser una **aplicación de línea de comando** requiere de ciertos conocimientos avanzados de informática. Puede consultar la [**Guía para Novatos**](https://github.com/PedroPareja/stock-analyst-docs/wiki/Gu%C3%ADa-para-Novatos)
 
+Esta aplicación **no está pensada** para modelar **empresas financieras o cíclicas**
+
 ## Requisitos del Sistema
 
 El sistema debe tener instalado **.Net 6.0** para **aplicaciones de escritorio windows x64** (.NET Desktop Runtime).
