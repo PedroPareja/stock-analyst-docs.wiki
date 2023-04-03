@@ -55,7 +55,7 @@ analyst search "Storskogen Group"
 ```
 ![](https://github.com/PedroPareja/stock-analyst-docs/raw/main/Media/Images/Screens/search-example.png)
 
-## Datos Fundamentales - Importación desde TIKR
+## Datos Fundamentales - ~Importación desde TIKR~
 
 Obtendremos los datos fundamentales de las distintas compañías a través de TIKR. 
 
