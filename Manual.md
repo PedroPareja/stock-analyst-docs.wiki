@@ -57,6 +57,8 @@ analyst search "Storskogen Group"
 
 ## Datos Fundamentales - ~Importación desde TIKR~
 
+_Nota: esta funcionalidad ya no está disponible_
+
 Obtendremos los datos fundamentales de las distintas compañías a través de TIKR. 
 
 **TIKR debe de estar en inglés** o la importación no funcionará.
